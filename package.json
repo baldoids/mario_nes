@@ -1,0 +1,19 @@
+{
+  "name": "mario_nes",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "test",
+    "dev": "vite"
+  },
+  "author": "baldo.aguilar",
+  "license": "ISC",
+  "dependencies": {
+    "lit": "^3.3.1",
+    "nes.css": "^2.2.1"
+  },
+  "devDependencies": {
+    "vite": "^7.1.7"
+  }
+}
